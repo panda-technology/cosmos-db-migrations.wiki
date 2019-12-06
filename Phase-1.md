@@ -1,4 +1,4 @@
-Create solutions
+Copy code from our internal project to
 
 ```
 /src
